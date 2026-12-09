@@ -13,6 +13,7 @@ use SSolWEB\StringMorpher\Instances\StringMorpherInstance;
  * @method static StringMorpherInstance escapeHtml(string $input)
  * @method static StringMorpherInstance fromBase64(string $input)
  * @method static StringMorpherInstance limit(string $input, int $length, string $end = null)
+ * @method static StringMorpherInstance limitWords(string $input, int $words = 100, string $end = '...')
  * @method static StringMorpherInstance normalize(string $input)
  * @method static StringMorpherInstance onlyAlpha(string $input)
  * @method static StringMorpherInstance onlyNumbers(string $input)

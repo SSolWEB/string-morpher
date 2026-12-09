@@ -21,6 +21,7 @@ use Stringable;
  * @method StringMorpherInstance escapeHtml()
  * @method StringMorpherInstance fromBase64()
  * @method StringMorpherInstance limit(int $length, string|null $end = null)
+ * @method StringMorpherInstance limitWords(int $words = 100, string $end = '...')
  * @method StringMorpherInstance normalize()
  * @method StringMorpherInstance onlyAlpha()
  * @method StringMorpherInstance onlyNumbers()
