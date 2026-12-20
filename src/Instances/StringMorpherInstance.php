@@ -17,6 +17,7 @@ use Stringable;
  *
  * @method StringMorpherInstance append(string $append)
  * @method StringMorpherInstance capitalize()
+ * @method StringMorpherInstance collapseWhitespace()
  * @method StringMorpherInstance encodeUrl()
  * @method StringMorpherInstance escapeHtml()
  * @method StringMorpherInstance fromBase64()

@@ -9,6 +9,7 @@ use SSolWEB\StringMorpher\Instances\StringMorpherInstance;
 /**
  * @method static StringMorpherInstance append(string $input, string $append)
  * @method static StringMorpherInstance capitalize(string $input)
+ * @method static StringMorpherInstance collapseWhitespace(string $input)
  * @method static StringMorpherInstance encodeUrl(string $input)
  * @method static StringMorpherInstance escapeHtml(string $input)
  * @method static StringMorpherInstance fromBase64(string $input)
