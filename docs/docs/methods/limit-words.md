@@ -14,7 +14,18 @@ preserves spacing between retained words and appends `'...'`. A limit below one 
 
 ```php
 $string = 'The quick brown fox';
-echo SM::limitWords($string, 3); // The quick brown...
-echo SM::make($string)->limitWords(3); // The quick brown...
-echo SM::limitWords($string, 3, '[...]'); // The quick brown[...]
+echo SM::limitWords($string, 3);
+// The quick brown...
+
+// or fluent
+echo SM::make($string)->limitWords(3);
+// The quick brown...
+```
+
+## More examples
+
+```php
+// set ending string
+echo SM::limitWords($string, 3, '[...]');
+// The quick brown[...]
 ```
